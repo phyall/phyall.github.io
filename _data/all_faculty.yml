@@ -460,6 +460,32 @@
   slug: suman-kundu
 
 
+- name: Sourav Nandy
+  last_name: nandy
+  gender: male
+  designation: Assistant Professor
+  affiliation: primary
+  other_affiliation: 
+  position: regular
+  status: current
+  now:
+  head: false
+  year_joined: 2026
+  year_left:
+  date_joined: 20261201
+  email: snandy@iitpkd.ac.in
+  iit_url: "https://iitpkd.ac.in/people/snandy"
+  personal_url: 
+  photo: blank.png
+  type: theory
+  area: [cmp_theory]
+  research: ""
+  office: ""
+  phone: 
+  note:
+  slug: sourav-nandy
+
+
 ######################################################################
 # Associated Faculty
 ######################################################################
